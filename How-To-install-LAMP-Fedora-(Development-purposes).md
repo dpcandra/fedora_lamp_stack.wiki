@@ -48,4 +48,21 @@ To displaying **ERROR** message , edit file `/etc/php.ini`
 find this code `display_errors = Off` to `display_errors = On`
 
 Install **XDEBUG** _*optional_ `$ sudo dnf install php-xdebug` , xdebug extension already attached on php.ini don't need to edit the config. all you need to do is restart the service `$ sudo systemctl restart httpd.service`
+
+![](https://d1.awsstatic.com/logos/partners/MariaDB_Logo.d8a208f0a889a8f0f0551b8391a065ea79c54f3a.png)
+
+4. Install mariadb, Mariadb is **Preinstalled** on fedora , don't need to install
+
+enable the service
+
+`$ sudo systemctl enable mariadb` and start the service `$ sudo systemctl start mariadb`
+
+root account for mysql is still lock , you must login to mariadb with **sudo** `$ sudo mysql -u root -p` with default password is root, inside mariadb with root account , run this command : 
+
+`GRANT ALL PRIVILEGES on *.* to 'root'@'localhost' IDENTIFIED BY 'root'; FLUSH PRIVILEGES;`
+
+after that exit mariadb , and you will able to login into mariadb _**without Sudo**_ `mysqli -u root -p`
+
+
+
  
