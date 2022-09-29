@@ -1,5 +1,8 @@
 Welcome to the fedoralamp wiki!
 
+
+![](https://149366088.v2.pressablecdn.com/wp-content/uploads/2019/02/new-fedora-logo-typeface.png)
+
 Follow This step to able to install LAMP stack for development purposes on Fedora Linux
 
 1. **Disable SElinux Firewall**
@@ -7,7 +10,7 @@ if SeLinux enable you want able to open project from another computer or downloa
 open file `/etc/selinux/config` with text editor
 find `SELINUX=enforcing` and change to `SELINUX=disabled`
 
-![apache img](https://www.teknokudet.com/wp-content/uploads/2022/01/Apache_HTTP_server_logo_2019-present.svg1_.png)
+![](https://usuploads.s3.amazonaws.com/itlearn360/uploads/2018/01/Apache-HTTP-Server-logo-min.png)
 
 2. **Install Apache**
 `$ sudo dnf install httpd` 
@@ -28,6 +31,7 @@ The root directory by default `/var/www/html`
 
 To able write in root folder you can change user and access to the html folder `$ sudo chown -R user:user` , `$ sudo chmod -R 775 /foldername` flag -R mean apply everything in that folder item/subfolder
 
+![](https://avatars.githubusercontent.com/u/25158?s=280&v=4)
 
 3. Install php `$ sudo dnf install php`
 
@@ -39,4 +43,9 @@ after installing php check the php version installed on the terminal `$ php -v`
 
 to check php is working properly create new file for example **index.php** , and insert this code 
 `<?php phpinfo(); ?>`
+
+To displaying **ERROR** message , edit file `/etc/php.ini`
+find this code `display_errors = Off` to `display_errors = On`
+
+Install **XDEBUG** _*optional_ `$ sudo dnf install php-xdebug` , xdebug extension already attached on php.ini don't need to edit the config. all you need to do is restart the service `$ sudo systemctl restart httpd.service`
  
