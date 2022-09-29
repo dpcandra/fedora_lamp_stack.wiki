@@ -31,7 +31,7 @@ Open **Localhost** in the browser you should see the Fedora Apache Landing page
 
 The root directory by default `/var/www/html`
 
-To able write in root folder you can change user and access to the html folder `$ sudo chown -R user:user` , `$ sudo chmod -R 775 /foldername` flag -R mean apply everything in that folder item/subfolder
+To able write in root folder you can change user and access to the html folder `$ sudo chown -R user:user /foldername` , `$ sudo chmod -R 775 /foldername` flag -R mean apply everything in that folder item/subfolder
 
 ![](https://avatars.githubusercontent.com/u/25158?s=280&v=4)
 
