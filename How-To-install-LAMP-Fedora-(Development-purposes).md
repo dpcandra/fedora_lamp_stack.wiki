@@ -7,10 +7,10 @@ DM me on Instagram : [kcandradp](https://www.instagram.com/kcandradp/)
 
 Follow This step to able to install LAMP stack for development purposes on Fedora Linux
 
-1. **Disable SElinux Firewall**
-if SeLinux enable you want able to open project from another computer or downloaded project
+1. **Disable SElinux Firewall**,
+if SeLinux enable you would not able to open project from another computer or open downloaded project
 open file `/etc/selinux/config` with text editor
-find `SELINUX=enforcing` and change to `SELINUX=disabled`
+find `SELINUX=enforcing` and change to `SELINUX=disabled` , save and exit now the firewall SElinux is disabled
 
 ![](https://usuploads.s3.amazonaws.com/itlearn360/uploads/2018/01/Apache-HTTP-Server-logo-min.png)
 
