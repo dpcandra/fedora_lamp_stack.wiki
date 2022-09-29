@@ -80,7 +80,7 @@ Scroll to end of page you will see this error :
 How to solve this problem : 
 
 Click the `Find out why` , and click `Create` link to generating missing phpmyadmin database
-after that it will automatically generating PMAdb and phpmyadmindb, and problome Fix
+after that it will automatically generating PMAdb and phpmyadmindb, and problem Fix
 
 
 Now you Apache/MariaDb/PHP ready for development 
