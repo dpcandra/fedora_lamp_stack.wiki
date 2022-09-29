@@ -8,9 +8,9 @@ DM me on Instagram : [kcandradp](https://www.instagram.com/kcandradp/)
 Follow This step to able to install LAMP stack for development purposes on Fedora Linux
 
 1. **Disable SElinux Firewall**,
-if SeLinux enable you would not able to open project from another computer or open downloaded project
-open file `/etc/selinux/config` with text editor
-find `SELINUX=enforcing` and change to `SELINUX=disabled` , save and exit now the firewall SElinux is disabled
+if SeLinux is enable you would not able to open project from another computer or open downloaded project.
+Open file `/etc/selinux/config` with text editor,
+find `SELINUX=enforcing` and change to `SELINUX=disabled` , save and exit now the firewall SElinux is disabled.
 
 ![](https://usuploads.s3.amazonaws.com/itlearn360/uploads/2018/01/Apache-HTTP-Server-logo-min.png)
 
@@ -21,9 +21,9 @@ find `SELINUX=enforcing` and change to `SELINUX=disabled` , save and exit now th
 
 `$ sudo systemctl start httpd.service` 
 
-after install you can enable and start the service using **systemd**.
-Disable the open port for forbid another people accessing your computer edit apache conf file
-`/etc/httpd/conf/httpd.conf` find `Listen 80` and change it into `Listen 127.0.0.1:80 `
+After installing apache you can enable and start the service using **systemd**.
+Disable the open port to forbid another people accessing your computer from local network, edit apache configuration file
+`/etc/httpd/conf/httpd.conf`, find `Listen 80` and change it into `Listen 127.0.0.1:80`, now your web server is closed and only can be accessed from your computer (local development).
 
 if there any error on config file you can check using `$ sudo systemctl status httpd.service` to see the service is running normally/error
 
