@@ -1,7 +1,9 @@
-Welcome to the fedoralamp wiki!
-
+Welcome to the fedoralamp wiki! _by : Candra Dharma_
 
 ![](https://149366088.v2.pressablecdn.com/wp-content/uploads/2019/02/new-fedora-logo-typeface.png)
+
+
+DM me on Instagram : [kcandradp](https://www.instagram.com/kcandradp/)
 
 Follow This step to able to install LAMP stack for development purposes on Fedora Linux
 
@@ -61,8 +63,29 @@ root account for mysql is still lock , you must login to mariadb with **sudo** `
 
 `GRANT ALL PRIVILEGES on *.* to 'root'@'localhost' IDENTIFIED BY 'root'; FLUSH PRIVILEGES;`
 
-after that exit mariadb , and you will able to login into mariadb _**without Sudo**_ `mysqli -u root -p`
+after that exit mariadb , and you will able to login into mariadb _**without Sudo**_ `mysql -u root -p`
+
+![](https://docs.lando.dev/phpmyadmin/images/phpmyadminicon.png)
+
+4. phpMyAdmin
+
+`$ sudo dnf install phpMyAdmin` after that restart **httpd.service**
+
+access **localhost/phpmyadmin** user : root, password : root 
+
+Scroll to end of page you will see this error : 
+
+**_The phpMyAdmin configuration storage is not completely configured, some extended features have been deactivated. [Find out why]._**
+
+How to solve this problem : 
+
+Click the `Find out why` , and click `Create` link to generating missing phpmyadmin database
+after that it will automatically generating PMAdb and phpmyadmindb, and problome Fix
 
 
+Now you Apache/MariaDb/PHP ready for development 
+if you need help you can comment or dm me on Instagram : [kcandradp](https://www.instagram.com/kcandradp/)
+I speak English/Indonesia
 
+Thank you ~
  
